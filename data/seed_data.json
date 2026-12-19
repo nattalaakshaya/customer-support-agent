@@ -1,0 +1,562 @@
+{
+  "app": "Nimbus Pay (UPI + wallet app)",
+  "customers": [
+    {
+      "id": "priya",
+      "name": "Priya Reddy",
+      "city": "Hyderabad",
+      "device": "Samsung Galaxy A34",
+      "os": "Android 13",
+      "app_version": "2.4.0",
+      "plan": "Premium",
+      "language": "English",
+      "tech_level": "beginner"
+    },
+    {
+      "id": "arjun",
+      "name": "Arjun Mehta",
+      "city": "Bengaluru",
+      "device": "iPhone 14",
+      "os": "iOS 17.2",
+      "app_version": "2.4.0",
+      "plan": "Free",
+      "language": "English",
+      "tech_level": "expert"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Lakshmi Narayanan",
+      "city": "Chennai",
+      "device": "Redmi Note 11",
+      "os": "Android 12",
+      "app_version": "2.3.1",
+      "plan": "Free",
+      "language": "Telugu",
+      "tech_level": "beginner"
+    },
+    {
+      "id": "rohit",
+      "name": "Rohit Sharma",
+      "city": "Pune",
+      "device": "OnePlus 9",
+      "os": "Android 14",
+      "app_version": "2.4.0",
+      "plan": "Premium",
+      "language": "Hindi",
+      "tech_level": "intermediate"
+    },
+    {
+      "id": "fatima",
+      "name": "Fatima Sheikh",
+      "city": "Hyderabad",
+      "device": "iPhone 12",
+      "os": "iOS 16.7",
+      "app_version": "2.3.1",
+      "plan": "Free",
+      "language": "English",
+      "tech_level": "intermediate"
+    },
+    {
+      "id": "karthik",
+      "name": "Karthik Subramanian",
+      "city": "Coimbatore",
+      "device": "Realme 9 Pro",
+      "os": "Android 13",
+      "app_version": "2.4.0",
+      "plan": "Premium",
+      "language": "English",
+      "tech_level": "expert"
+    },
+    {
+      "id": "ananya",
+      "name": "Ananya Das",
+      "city": "Kolkata",
+      "device": "Pixel 7",
+      "os": "Android 14",
+      "app_version": "2.4.0",
+      "plan": "Free",
+      "language": "English",
+      "tech_level": "intermediate"
+    },
+    {
+      "id": "suresh",
+      "name": "Suresh Babu",
+      "city": "Vijayawada",
+      "device": "Vivo Y21",
+      "os": "Android 11",
+      "app_version": "2.2.5",
+      "plan": "Free",
+      "language": "Telugu",
+      "tech_level": "beginner"
+    },
+    {
+      "id": "neha",
+      "name": "Neha Kapoor",
+      "city": "Delhi",
+      "device": "iPhone 13",
+      "os": "iOS 17.1",
+      "app_version": "2.4.0",
+      "plan": "Premium",
+      "language": "Hindi",
+      "tech_level": "beginner"
+    },
+    {
+      "id": "vikram",
+      "name": "Vikram Singh",
+      "city": "Jaipur",
+      "device": "Samsung Galaxy S21",
+      "os": "Android 13",
+      "app_version": "2.4.0",
+      "plan": "Premium",
+      "language": "English",
+      "tech_level": "expert"
+    },
+    {
+      "id": "meera",
+      "name": "Meera Iyer",
+      "city": "Mumbai",
+      "device": "Xiaomi 12",
+      "os": "Android 13",
+      "app_version": "2.3.1",
+      "plan": "Free",
+      "language": "English",
+      "tech_level": "intermediate"
+    },
+    {
+      "id": "imran",
+      "name": "Imran Khan",
+      "city": "Lucknow",
+      "device": "Poco X5",
+      "os": "Android 12",
+      "app_version": "2.4.0",
+      "plan": "Free",
+      "language": "Hindi",
+      "tech_level": "beginner"
+    }
+  ],
+  "tickets": [
+    {
+      "customer_id": "priya",
+      "ticket_id": "T-1001",
+      "date": "2026-10-02",
+      "title": "App crashes right after login",
+      "platform": "Android",
+      "crash_log": "FATAL EXCEPTION: main\nProcess: com.nimbus.pay, PID: 18342\njava.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.nimbus.pay.auth.Session.getToken()' on a null object reference\n  at com.nimbus.pay.auth.LoginViewModel.onLoginSuccess(LoginViewModel.kt:142)\n  at com.nimbus.pay.ui.LoginFragment$onViewCreated$3.invoke(LoginFragment.kt:88)",
+      "description": "I enter my OTP and the app closes immediately. Tried 4 times. I am not good with phones, please help.",
+      "resolution": "Cleared app cache (Settings > Apps > Nimbus Pay > Storage > Clear cache) and logged in again.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "high",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "priya",
+      "ticket_id": "T-1042",
+      "date": "2026-10-29",
+      "title": "Login crash again after update",
+      "platform": "Android",
+      "crash_log": "FATAL EXCEPTION: main\nProcess: com.nimbus.pay, PID: 18342\njava.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.nimbus.pay.auth.Session.getToken()' on a null object reference\n  at com.nimbus.pay.auth.LoginViewModel.onLoginSuccess(LoginViewModel.kt:142)\n  at com.nimbus.pay.ui.LoginFragment$onViewCreated$3.invoke(LoginFragment.kt:88)",
+      "description": "Same crash as last time! I already told your team this. The app updated to 2.4.0 yesterday.",
+      "resolution": "Cache clear worked again; engineering confirmed bug NIM-2210 in 2.4.0 session handling, fix planned in 2.5.0.",
+      "resolved": true,
+      "frustration": 5,
+      "severity": "high",
+      "contacts_needed": 2,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "priya",
+      "ticket_id": "T-1090",
+      "date": "2026-11-20",
+      "title": "Statement PDF not opening",
+      "platform": "Android",
+      "crash_log": "FATAL EXCEPTION: image-loader\nProcess: com.nimbus.pay, PID: 22910\njava.lang.OutOfMemoryError: Failed to allocate a 33177612 byte allocation with 25165824 free bytes\n  at android.graphics.BitmapFactory.nativeDecodeAsset(Native Method)\n  at com.nimbus.pay.ui.statements.StatementPreview.loadPage(StatementPreview.kt:61)",
+      "description": "Trying to view my October statement, app freezes then closes.",
+      "resolution": "Asked to download the statement by email instead; low-memory device. Suggested closing background apps.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "arjun",
+      "ticket_id": "T-1005",
+      "date": "2026-10-05",
+      "title": "Payment sheet crash on iPhone",
+      "platform": "iOS",
+      "crash_log": "Exception Type:  EXC_BAD_ACCESS (SIGSEGV)\nException Subtype: KERN_INVALID_ADDRESS at 0x0000000000000010\nTriggered by Thread:  0\nThread 0 Crashed:\n0  NimbusPay  0x0000000104a3c1f4 PaymentSheetController.confirmPayment() + 412\n1  NimbusPay  0x0000000104a3b0a8 @objc PaymentSheetController.didTapPay(_:) + 96",
+      "description": "App crashes when I tap Pay on the confirmation screen. Crash log attached. Happens only with saved cards.",
+      "resolution": "Known bug NIM-2188 (null card token). Workaround: remove and re-add the card. Fixed in 2.4.1.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "high",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "arjun",
+      "ticket_id": "T-1071",
+      "date": "2026-11-12",
+      "title": "Face ID prompt crash",
+      "platform": "iOS",
+      "crash_log": "Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[LAContext evaluatePolicy:localizedReason:reply:]: localizedReason parameter is empty'\n*** First throw call stack:\n(0x1a8b2c0 0x19f3e0c ... NimbusPay 0x1049e2a8c BiometricGate.authenticate() )",
+      "description": "Crash when opening app with Face ID enabled after the iOS 17.2 update. Stack trace says empty localizedReason.",
+      "resolution": "Confirmed regression NIM-2231. Workaround: disable Face ID in app settings, use PIN until 2.5.0.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "lakshmi",
+      "ticket_id": "T-1013",
+      "date": "2026-10-09",
+      "title": "Payment stuck pending",
+      "platform": "Android",
+      "crash_log": "E/UpiCollect: PSP response code U30: Debit has been failed (BANK_TIMEOUT)\nE/PaymentFlow: Transaction TXN4471829033 stuck in PENDING for 1800s, no callback received\n  at com.nimbus.pay.upi.CallbackPoller.poll(CallbackPoller.kt:57)",
+      "description": "Naa payment pending ani chupistundi, money kattindi. (Payment shows pending, money was debited.)",
+      "resolution": "Explained bank timeouts reverse within 24-48 hours; raised a trace with the PSP; refund auto-reversed next day.",
+      "resolved": true,
+      "frustration": 4,
+      "severity": "high",
+      "contacts_needed": 2,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "lakshmi",
+      "ticket_id": "T-1066",
+      "date": "2026-11-09",
+      "title": "Pending payment again",
+      "platform": "Android",
+      "crash_log": "E/UpiCollect: PSP response code U30: Debit has been failed (BANK_TIMEOUT)\nE/PaymentFlow: Transaction TXN4471829033 stuck in PENDING for 1800s, no callback received\n  at com.nimbus.pay.upi.CallbackPoller.poll(CallbackPoller.kt:57)",
+      "description": "Malli ade problem. Naaku bhayam ga undi. (Same problem again, I am scared.)",
+      "resolution": "Sent trace immediately, replied in Telugu with simple steps; refund within 6 hours. Advised using wallet for small payments.",
+      "resolved": true,
+      "frustration": 4,
+      "severity": "high",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "rohit",
+      "ticket_id": "T-1021",
+      "date": "2026-10-16",
+      "title": "App closes randomly in background",
+      "platform": "Android",
+      "crash_log": "W/WorkManager: Work [ id=9f2c..., tags={ com.nimbus.pay.sync.TxnSyncWorker } ] was cancelled\nE/BatteryOpt: Process killed by OEM battery optimizer while foreground service starting\nException: android.app.ForegroundServiceStartNotAllowedException",
+      "description": "Mere transactions sync nahi ho rahe, app background mein band ho jata hai. (My transactions don't sync, app closes in background.)",
+      "resolution": "OnePlus battery optimizer was killing the app. Set Battery > Nimbus Pay > Don't optimize.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "rohit",
+      "ticket_id": "T-1088",
+      "date": "2026-11-19",
+      "title": "Sync slow after enabling contacts",
+      "platform": "Android",
+      "crash_log": "ANR in com.nimbus.pay (com.nimbus.pay/.ui.home.HomeActivity)\nReason: Input dispatching timed out (HomeActivity is not responding. Waiting to send non-key event because the touched window has not finished processing certain input events)\nCPU usage: 96% com.nimbus.pay\n  at com.nimbus.pay.sync.ContactSyncWorker.doWork(ContactSyncWorker.kt:204)",
+      "description": "App hangs for 10 seconds on opening home screen since I allowed contacts sync.",
+      "resolution": "ANR in ContactSyncWorker (NIM-2240). Turned off contact sync for now; fix in 2.5.0.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "fatima",
+      "ticket_id": "T-1025",
+      "date": "2026-10-20",
+      "title": "Cannot connect to servers",
+      "platform": "iOS",
+      "crash_log": "javax.net.ssl.SSLHandshakeException: Chain validation failed\n  at com.nimbus.pay.net.ApiClient.execute(ApiClient.kt:73)\nCaused by: java.security.cert.CertificateExpiredException: current time: 2026-11-04T09:12:44Z, validation time: 2026-11-04T09:12:44Z",
+      "description": "Getting 'secure connection failed' error since this morning. Other apps work fine.",
+      "resolution": "Server certificate rotation issue on old app version 2.3.1. Updating to latest fixed it.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "high",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "fatima",
+      "ticket_id": "T-1079",
+      "date": "2026-11-16",
+      "title": "Statement download fails",
+      "platform": "iOS",
+      "crash_log": "",
+      "description": "Download statement button spins forever.",
+      "resolution": "Cleared cache and retried; worked. Server was slow during maintenance window.",
+      "resolved": true,
+      "frustration": 1,
+      "severity": "low",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "karthik",
+      "ticket_id": "T-1030",
+      "date": "2026-10-24",
+      "title": "Database corrupted error after crash",
+      "platform": "Android",
+      "crash_log": "android.database.sqlite.SQLiteDatabaseCorruptException: database disk image is malformed (code 11)\n  at android.database.sqlite.SQLiteConnection.nativeExecuteForCursorWindow(Native Method)\n  at com.nimbus.pay.data.TxnDao_Impl.getRecent(TxnDao_Impl.java:118)",
+      "description": "App shows 'malformed database' after a forced shutdown. I have 3 months of transactions, can't lose them.",
+      "resolution": "Engineer-level fix: clear app data and re-sync from server (data lives on server, nothing lost). Provided exact steps and log path.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "high",
+      "contacts_needed": 1,
+      "escalated_to_human": true
+    },
+    {
+      "customer_id": "karthik",
+      "ticket_id": "T-1093",
+      "date": "2026-11-22",
+      "title": "API timeout on webhook test",
+      "platform": "Android",
+      "crash_log": "javax.net.ssl.SSLHandshakeException: Chain validation failed\n  at com.nimbus.pay.net.ApiClient.execute(ApiClient.kt:73)\nCaused by: java.security.cert.CertificateExpiredException: current time: 2026-11-04T09:12:44Z, validation time: 2026-11-04T09:12:44Z",
+      "description": "Testing your business API; getting handshake failures from our staging proxy.",
+      "resolution": "Customer's proxy had an outdated CA bundle. Pointed to our CA chain docs.",
+      "resolved": true,
+      "frustration": 1,
+      "severity": "low",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "ananya",
+      "ticket_id": "T-1038",
+      "date": "2026-10-30",
+      "title": "Login crash on Pixel 7",
+      "platform": "Android",
+      "crash_log": "FATAL EXCEPTION: main\nProcess: com.nimbus.pay, PID: 18342\njava.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.nimbus.pay.auth.Session.getToken()' on a null object reference\n  at com.nimbus.pay.auth.LoginViewModel.onLoginSuccess(LoginViewModel.kt:142)\n  at com.nimbus.pay.ui.LoginFragment$onViewCreated$3.invoke(LoginFragment.kt:88)",
+      "description": "Crashes at login after entering OTP, Pixel 7 Android 14, version 2.4.0.",
+      "resolution": "Known issue NIM-2210. Cache clear resolved it.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "suresh",
+      "ticket_id": "T-1044",
+      "date": "2026-11-01",
+      "title": "Cannot find where to pay electricity bill",
+      "platform": "Android",
+      "crash_log": "",
+      "description": "Bill pay ekkada undi? App open chesthe konchem chala icons unnayi. (Where is bill pay? Too many icons.)",
+      "resolution": "Guided step by step in Telugu: Home > Bills > Electricity. Added a home screen shortcut.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "low",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "suresh",
+      "ticket_id": "T-1085",
+      "date": "2026-11-18",
+      "title": "App very slow on old phone",
+      "platform": "Android",
+      "crash_log": "FATAL EXCEPTION: image-loader\nProcess: com.nimbus.pay, PID: 22910\njava.lang.OutOfMemoryError: Failed to allocate a 33177612 byte allocation with 25165824 free bytes\n  at android.graphics.BitmapFactory.nativeDecodeAsset(Native Method)\n  at com.nimbus.pay.ui.statements.StatementPreview.loadPage(StatementPreview.kt:61)",
+      "description": "Phone chala slow, app open avvadam ledu. (Phone is very slow, app won't open.)",
+      "resolution": "Android 11 low-RAM device; recommended Nimbus Lite, cleared storage. Worked.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "medium",
+      "contacts_needed": 2,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "neha",
+      "ticket_id": "T-1051",
+      "date": "2026-11-05",
+      "title": "Face ID not working",
+      "platform": "iOS",
+      "crash_log": "Terminating app due to uncaught exception 'NSInvalidArgumentException', reason: '-[LAContext evaluatePolicy:localizedReason:reply:]: localizedReason parameter is empty'\n*** First throw call stack:\n(0x1a8b2c0 0x19f3e0c ... NimbusPay 0x1049e2a8c BiometricGate.authenticate() )",
+      "description": "Face ID wala option dikh nahi raha aur app band ho jata hai. (Face ID option missing and app closes.)",
+      "resolution": "NIM-2231. Gave simple Hindi steps to switch to PIN login temporarily.",
+      "resolved": true,
+      "frustration": 3,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "neha",
+      "ticket_id": "T-1098",
+      "date": "2026-11-23",
+      "title": "Refund not received for failed payment",
+      "platform": "iOS",
+      "crash_log": "E/UpiCollect: PSP response code U30: Debit has been failed (BANK_TIMEOUT)\nE/PaymentFlow: Transaction TXN4471829033 stuck in PENDING for 1800s, no callback received\n  at com.nimbus.pay.upi.CallbackPoller.poll(CallbackPoller.kt:57)",
+      "description": "3 din ho gaye, paise nahi aaye. Bahut pareshan hoon. (3 days, money not back, very upset.)",
+      "resolution": "Escalated to payments team; refund processed manually with apology credit of Rs 100.",
+      "resolved": true,
+      "frustration": 5,
+      "severity": "high",
+      "contacts_needed": 3,
+      "escalated_to_human": true
+    },
+    {
+      "customer_id": "vikram",
+      "ticket_id": "T-1056",
+      "date": "2026-11-08",
+      "title": "Crash on payment confirmation",
+      "platform": "Android",
+      "crash_log": "FATAL EXCEPTION: main\nProcess: com.nimbus.pay, PID: 18342\njava.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String com.nimbus.pay.auth.Session.getToken()' on a null object reference\n  at com.nimbus.pay.auth.LoginViewModel.onLoginSuccess(LoginViewModel.kt:142)\n  at com.nimbus.pay.ui.LoginFragment$onViewCreated$3.invoke(LoginFragment.kt:88)",
+      "description": "Tap Pay > crash. Reproducible 100% with UPI Lite enabled. Logcat attached.",
+      "resolution": "Bug NIM-2219 with UPI Lite flag. Disabled UPI Lite temporarily; fixed server-side flag next day.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "medium",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "meera",
+      "ticket_id": "T-1060",
+      "date": "2026-11-10",
+      "title": "Notifications not arriving",
+      "platform": "Android",
+      "crash_log": "W/WorkManager: Work [ id=9f2c..., tags={ com.nimbus.pay.sync.TxnSyncWorker } ] was cancelled\nE/BatteryOpt: Process killed by OEM battery optimizer while foreground service starting\nException: android.app.ForegroundServiceStartNotAllowedException",
+      "description": "No payment notifications since last week. Xiaomi phone.",
+      "resolution": "MIUI autostart was disabled. Enabled Autostart + No restrictions in battery settings.",
+      "resolved": true,
+      "frustration": 2,
+      "severity": "low",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "meera",
+      "ticket_id": "T-1100",
+      "date": "2026-11-25",
+      "title": "Cannot update app",
+      "platform": "Android",
+      "crash_log": "",
+      "description": "Play Store says update pending but never installs.",
+      "resolution": "Cleared Play Store cache and restarted device.",
+      "resolved": true,
+      "frustration": 1,
+      "severity": "low",
+      "contacts_needed": 1,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "imran",
+      "ticket_id": "T-1064",
+      "date": "2026-11-11",
+      "title": "Money deducted but order failed",
+      "platform": "Android",
+      "crash_log": "E/UpiCollect: PSP response code U30: Debit has been failed (BANK_TIMEOUT)\nE/PaymentFlow: Transaction TXN4471829033 stuck in PENDING for 1800s, no callback received\n  at com.nimbus.pay.upi.CallbackPoller.poll(CallbackPoller.kt:57)",
+      "description": "Paise kat gaye lekin payment fail dikha raha hai. (Money deducted but payment shows failed.)",
+      "resolution": "Pending reversal; raised trace; explained timeline in simple Hindi.",
+      "resolved": true,
+      "frustration": 4,
+      "severity": "high",
+      "contacts_needed": 2,
+      "escalated_to_human": false
+    },
+    {
+      "customer_id": "imran",
+      "ticket_id": "T-1103",
+      "date": "2026-11-27",
+      "title": "Same pending issue again",
+      "platform": "Android",
+      "crash_log": "E/UpiCollect: PSP response code U30: Debit has been failed (BANK_TIMEOUT)\nE/PaymentFlow: Transaction TXN4471829033 stuck in PENDING for 1800s, no callback received\n  at com.nimbus.pay.upi.CallbackPoller.poll(CallbackPoller.kt:57)",
+      "description": "Fir se same problem. Aap log kuch karte kyun nahi? (Same again. Why don't you do anything?)",
+      "resolution": "Escalated: repeated BANK_TIMEOUT with the same bank (SBI). Engineering opened incident INC-77 with the bank.",
+      "resolved": true,
+      "frustration": 5,
+      "severity": "high",
+      "contacts_needed": 2,
+      "escalated_to_human": true
+    }
+  ],
+  "global_fixes": [
+    {
+      "problem": "App crashes right after OTP login (NullPointerException in LoginViewModel, version 2.4.0)",
+      "fix": "Clear app cache and log in again. Permanent fix in 2.5.0 (NIM-2210).",
+      "times_worked": 3,
+      "source_customers": [
+        "priya",
+        "ananya"
+      ]
+    },
+    {
+      "problem": "Payment stuck in PENDING after debit (BANK_TIMEOUT)",
+      "fix": "Raise PSP trace immediately; auto-reversal in 6 to 48 hours; tell the customer the exact timeline in their language.",
+      "times_worked": 4,
+      "source_customers": [
+        "lakshmi",
+        "imran",
+        "neha"
+      ]
+    },
+    {
+      "problem": "Face ID crash on iOS 17.x (empty localizedReason)",
+      "fix": "Switch to PIN login until 2.5.0 (NIM-2231).",
+      "times_worked": 2,
+      "source_customers": [
+        "arjun",
+        "neha"
+      ]
+    },
+    {
+      "problem": "App killed in background / notifications missing on OnePlus, Xiaomi, Vivo",
+      "fix": "Disable battery optimization and enable Autostart for Nimbus Pay.",
+      "times_worked": 2,
+      "source_customers": [
+        "rohit",
+        "meera"
+      ]
+    },
+    {
+      "problem": "OutOfMemoryError on low-RAM Android phones when opening statement PDF",
+      "fix": "Email the statement instead or recommend Nimbus Lite.",
+      "times_worked": 2,
+      "source_customers": [
+        "priya",
+        "suresh"
+      ]
+    },
+    {
+      "problem": "SSLHandshakeException / secure connection failed on app version 2.3.1 or older",
+      "fix": "Update the app (certificate rotation).",
+      "times_worked": 1,
+      "source_customers": [
+        "fatima"
+      ]
+    },
+    {
+      "problem": "Corrupted local database after forced shutdown",
+      "fix": "Clear app data and re-sync from server; no data lost.",
+      "times_worked": 1,
+      "source_customers": [
+        "karthik"
+      ]
+    }
+  ],
+  "human_lessons": [
+    {
+      "lesson": "When a customer reports the same issue for the 3rd time, skip troubleshooting questions, apologise once, and escalate with a full summary.",
+      "taught_by": "Support lead Divya"
+    },
+    {
+      "lesson": "For pending-debit payments, never ask for screenshots first. Raise the trace, then ask.",
+      "taught_by": "Payments team"
+    },
+    {
+      "lesson": "Beginners in Telugu/Hindi respond best to numbered steps of max 3 lines, no technical words.",
+      "taught_by": "Senior agent Ravi"
+    }
+  ]
+}
