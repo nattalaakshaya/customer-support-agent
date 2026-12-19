@@ -6,7 +6,7 @@ from groq import Groq
 
 load_dotenv()
 log = logging.getLogger("echo.llm")
-MODELS = ["openai/gpt-oss-120b", "qwen/qwen3-32b"]
+MODELS = ["openai/gpt-oss-120b"]
 _groq = None
 
 CATEGORIES = {
