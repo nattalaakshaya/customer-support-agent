@@ -1,1 +1,5 @@
 .env
+__pycache__/
+*.py[cod]
+data/escalations.json
+data/ticket_log.json
